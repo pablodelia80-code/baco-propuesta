@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="es-AR">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BACO Almacén de Vinos · Remedios de Escalada</title>
+<meta name="description" content="Vinos boutique, whiskys, licores y aperitivos elegidos por un sommelier. Degustaciones, eventos y Maridaje en casa en Cnel. Beltrán 338, Remedios de Escalada.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="video" href="videos/hero-scrub.mp4" type="video/mp4">
+<style>
+:root{
+  --black:#000; --ink:#0B0809; --ink2:#141012; --ink3:#1D1719; --line:rgba(243,236,224,.14);
+  --cream:#F3ECE0; --cream2:#E9DFCF; --mute:#B9AEA6; --mute2:#5C524E;
+  --wine:#7E1C33; --wine2:#A3284A; --wine3:#4A0D1C; --gold:#D4AE68; --gold2:#ECD3A0;
+  --display:'Cormorant Garamond',Georgia,serif; --text:'DM Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+html,body{overflow-x:clip}
+body{background:var(--black);color:var(--cream);font-family:var(--text);font-size:17px;line-height:1.55}
+body.locked{overflow:hidden}
+img,svg,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3,h4{font-family:var(--display);font-weight:500;line-height:.95}
+.wrap{width:min(1240px,100% - 32px);margin-inline:auto}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.cream-s .eyebrow{color:var(--wine)}
+.big{font-family:var(--display);font-weight:500;text-transform:uppercase;font-size:clamp(52px,8.4vw,132px);line-height:.9;letter-spacing:-.005em}
+.big em{font-style:italic;text-transform:none;color:var(--gold2);font-weight:400}
+.cream-s .big em{color:var(--wine)}
+.ghost{position:absolute;font-family:var(--display);font-weight:400;font-size:clamp(160px,24vw,380px);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(243,236,224,.13);pointer-events:none;user-select:none}
+.cream-s .ghost{-webkit-text-stroke:1px rgba(20,16,18,.12)}
+.lead{font-size:clamp(16px,1.35vw,19px);color:var(--mute);max-width:520px}
+.cream-s .lead{color:var(--mute2)}
+section{position:relative}
+.pad{padding:clamp(100px,13vw,180px) 0}
+.cream-s{background:var(--cream);color:#140F11}
+/* buttons: sharp, editorial, with a fill that sweeps in on hover */
+.btn{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:14px;padding:18px 30px;border-radius:2px;font-weight:500;font-size:12px;letter-spacing:.24em;text-transform:uppercase;white-space:nowrap;line-height:1;transition:color .5s var(--ease),border-color .5s var(--ease)}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;transform:scaleX(0);transform-origin:right;transition:transform .6s var(--ease)}
+.btn:hover::before,.btn:focus-visible::before{transform:scaleX(1);transform-origin:left}
+.btn .ar{display:inline-block;transition:transform .5s var(--ease)}
+.btn:hover .ar{transform:translateX(5px)}
+/* primary: deep bordeaux with a gold hairline */
+.btn-gold,.btn-wine{background:var(--wine);color:var(--cream);border:1px solid rgba(230,204,146,.55);box-shadow:inset 0 0 0 3px var(--wine),inset 0 0 0 4px rgba(230,204,146,.18)}
+.btn-gold::before,.btn-wine::before{background:var(--cream)}
+.btn-gold:hover,.btn-wine:hover{color:#140F11;border-color:var(--cream)}
+/* secondary: hairline outline */
+.btn-line{border:1px solid rgba(243,236,224,.45);color:var(--cream)}
+.btn-line::before{background:var(--cream)}
+.btn-line:hover{color:#140F11;border-color:var(--cream)}
+.cream-s .btn-line{border-color:rgba(20,15,17,.4);color:#140F11}
+.cream-s .btn-line::before{background:#140F11}
+.cream-s .btn-line:hover{color:var(--cream)}
+/* text link with underline + arrow */
+.lnk{display:inline-flex;align-items:center;gap:12px;padding:8px 0;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2);position:relative;white-space:nowrap}
+.lnk::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;opacity:.5;transform-origin:left;transition:opacity .4s}
+.lnk:hover::after{opacity:1;animation:lnk .7s var(--ease)}
+@keyframes lnk{0%{transform:scaleX(1);transform-origin:right}45%{transform:scaleX(0);transform-origin:right}46%{transform-origin:left}100%{transform:scaleX(1);transform-origin:left}}
+.lnk .ar{transition:transform .5s var(--ease)}
+.lnk:hover .ar{transform:translateX(5px)}
+.demo-tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:5px 11px;border-radius:999px;border:1px dashed var(--gold);color:var(--gold)}
+.cream-s .demo-tag{color:var(--wine);border-color:var(--wine)}
+.split .big{font-size:clamp(46px,5.6vw,96px)}
+.hint{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--mute);margin:8px 0 14px}
+.hint i{width:22px;height:22px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-style:normal;color:var(--gold);font-size:11px;animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateY(3px)}}
+.vid{width:100%;height:100%;object-fit:cover}
+.demo-bar{position:fixed;top:0;left:50%;transform:translateX(-50%);z-index:90;background:rgba(0,0,0,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--cream2);font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;padding:5px 14px 6px;border-radius:0 0 10px 10px;border:1px solid rgba(243,236,224,.15);border-top:0;white-space:nowrap;pointer-events:none}
+.demo-bar b{color:var(--gold2)}
+
+
+/* cursor */
+.cursor{position:fixed;top:0;left:0;width:8px;height:8px;border-radius:50%;background:var(--cream);pointer-events:none;z-index:400;transform:translate(-50%,-50%);mix-blend-mode:difference;transition:width .35s var(--ease),height .35s var(--ease),background .3s,border-color .3s;display:none;border:1px solid transparent}
+.cursor.big{width:30px;height:30px;background:transparent;border-color:rgba(236,211,160,.85);mix-blend-mode:normal}
+@media (hover:hover) and (pointer:fine){.cursor{display:block}}
+
+/* gate */
+.gate{position:fixed;inset:0;z-index:89;background:#000;display:grid;place-items:center;text-align:center;padding:24px;overflow:hidden}
+.gate video{position:absolute;inset:0;opacity:.35;filter:blur(2px)}
+.gate-in{position:relative}
+.gate-logo{font-family:var(--display);font-size:clamp(84px,17vw,190px);font-weight:500;letter-spacing:.12em;line-height:1}
+.gate-logo span{display:inline-block;opacity:0;transform:translateY(40px);animation:up 1.2s var(--ease) forwards}
+.gate-logo span:nth-child(2){animation-delay:.08s}.gate-logo span:nth-child(3){animation-delay:.16s}.gate-logo span:nth-child(4){animation-delay:.24s}
+@keyframes up{to{opacity:1;transform:none}}
+.gate .sub{color:var(--gold);letter-spacing:.4em;font-size:11px;text-transform:uppercase;margin:10px 0 40px}
+.gate-q{opacity:0;animation:fade 1s 1s forwards}
+.gate h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:24px}
+.gate-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.gate small{display:block;margin-top:26px;color:#8a7f79;font-size:11px;letter-spacing:.06em}
+@keyframes fade{to{opacity:1}}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:80;transition:background .4s,transform .6s var(--ease)}
+.nav.solid{background:rgba(0,0,0,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav.hide{transform:translateY(-100%)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{font-family:var(--display);font-size:28px;font-weight:600;letter-spacing:.22em;line-height:1}
+.logo small{display:block;font-family:var(--text);font-size:8.5px;letter-spacing:.42em;font-weight:500;color:var(--gold);margin-top:5px}
+.nav-links{display:flex;gap:30px;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.nav-links a{position:relative}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+.nav-links a:hover{color:var(--cream)}
+.nav-links a:hover::after{transform:scaleX(1);transform-origin:left}
+.nav-cta{padding:14px 22px;font-size:11px}
+.burger{display:none;width:44px;height:44px;place-items:center}
+.burger i{display:block;width:24px;height:1.5px;background:var(--cream);box-shadow:0 7px 0 var(--cream)}
+.mmenu{position:fixed;inset:0;z-index:79;background:var(--wine3);display:flex;flex-direction:column;justify-content:center;padding:0 24px;gap:4px;clip-path:circle(0 at calc(100% - 38px) 38px);transition:clip-path .8s var(--ease)}
+.mmenu.open{clip-path:circle(150% at calc(100% - 38px) 38px)}
+.mmenu a{font-family:var(--display);font-size:44px;text-transform:uppercase}
+@media (max-width:960px){.nav-links,.nav-cta{display:none}.burger{display:grid}}
+
+/* side index */
+.sidex{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:60;display:flex;flex-direction:column;gap:12px;align-items:flex-end;font-size:10px;font-weight:700;letter-spacing:.2em;color:var(--mute);mix-blend-mode:difference}
+.sidex a{display:flex;align-items:center;gap:10px;opacity:.5;transition:opacity .3s}
+.sidex a i{width:14px;height:1px;background:currentColor;transition:width .4s var(--ease)}
+.sidex a.on{opacity:1;color:var(--cream)}
+.sidex a.on i{width:34px}
+@media (max-width:1100px){.sidex{display:none}}
+
+/* HERO scrub */
+.hero{height:240vh;background:#000}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.hero-vid{position:absolute;top:0;right:0;width:74%;height:100%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 30%);mask-image:linear-gradient(90deg,transparent 0%,#000 30%)}
+.hero-vid video{width:100%;height:100%;object-fit:cover;object-position:56% 50%}
+.stage::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.45) 40%,transparent 62%)}
+@media (max-width:800px){.stage::after{background:linear-gradient(0deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.5) 45%,transparent 70%)}}
+.hero-glow{position:absolute;right:12%;top:50%;width:46vw;height:46vw;transform:translateY(-50%);background:radial-gradient(circle,rgba(126,28,51,.35),transparent 62%);pointer-events:none}
+.hero-text{position:absolute;left:max(16px,calc((100vw - 1240px)/2));top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;width:min(640px,90vw);z-index:3}
+.hslide{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%)}
+.hslide .num{font-family:var(--display);font-size:clamp(140px,17vw,260px);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(243,236,224,.2);position:absolute;left:-.06em;top:-.9em;z-index:-1}
+.hslide .eyebrow{display:block;margin-bottom:22px}
+.hslide p{margin-top:24px}
+.hslide .btns{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
+.hslide .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.hslide .ln>span{display:inline-block}
+.hero-bottom{position:absolute;left:max(16px,calc((100vw - 1240px)/2));right:max(16px,calc((100vw - 1240px)/2));bottom:28px;display:flex;justify-content:space-between;align-items:center;z-index:3;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
+.dots{display:flex;gap:10px;align-items:center}
+.dots i{width:22px;height:2px;background:rgba(243,236,224,.25);transition:all .5s var(--ease)}
+.dots i.on{width:46px;background:var(--gold)}
+.hprog{width:120px;height:1px;background:rgba(243,236,224,.2);position:relative;overflow:hidden}
+.hprog b{position:absolute;inset:0;background:var(--gold);transform-origin:left;transform:scaleX(0)}
+@media (max-width:800px){
+  .hero-vid{width:100%;height:62%;-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent);mask-image:linear-gradient(180deg,#000 60%,transparent)}
+  .hero-vid video{object-position:50% 50%}
+  .hero-text{top:auto;bottom:70px;height:50%;justify-content:flex-end}
+  .hslide{top:auto;bottom:0;transform:none}
+  .hslide .num{font-size:120px;top:-.55em}
+  .hero-glow{right:-10%;top:30%;width:120vw;height:120vw}
+  .big{font-size:clamp(46px,13vw,80px)}
+}
+
+/* wine wave */
+.wave-wrap{position:relative;z-index:5;margin-top:-1px;background:var(--wine3)}
+.wave{position:absolute;left:0;right:0;bottom:100%;height:160px;overflow:hidden;pointer-events:none}
+.wave svg{position:absolute;bottom:-1px;left:0;width:200%;height:100%;animation:wv 9s linear infinite}
+.wave svg.w2{animation-duration:14s;opacity:.55}
+@keyframes wv{to{transform:translateX(-50%)}}
+.marquee{padding:34px 0;overflow:hidden;background:var(--wine3)}
+.mq-track{display:flex;gap:46px;width:max-content;animation:mq 42s linear infinite;align-items:center}
+.mq-track span{font-family:var(--display);font-size:clamp(34px,4.8vw,64px);text-transform:uppercase;white-space:nowrap;color:var(--cream)}
+.mq-track span.o{color:transparent;-webkit-text-stroke:1px rgba(243,236,224,.6);font-style:italic;text-transform:none}
+.mq-track b{color:var(--gold);font-size:22px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* casa / vineyard */
+.casa{min-height:100vh;display:flex;align-items:center;overflow:hidden;background:#000}
+.casa .bg{position:absolute;inset:0}
+.casa .bg video{width:100%;height:120%;object-fit:cover;opacity:.55}
+.casa::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--wine3) 0%,rgba(0,0,0,.3) 30%,rgba(0,0,0,.55) 70%,#000 100%);pointer-events:none}
+.casa .wrap{position:relative;z-index:2}
+.casa .ghost{right:-2vw;top:-4vw}
+.manif{font-family:var(--display);font-size:clamp(32px,4.4vw,62px);line-height:1.08;max-width:1080px;margin-top:28px}
+.manif .w{opacity:.18;transition:opacity .25s}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:80px;border-top:1px solid var(--line);padding-top:34px}
+.stat b{font-family:var(--display);font-weight:400;font-size:clamp(52px,6vw,88px);display:block;line-height:1;color:var(--gold2)}
+.stat span{color:var(--mute);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+@media (max-width:760px){.stats{grid-template-columns:1fr 1fr}}
+
+/* split with tall video */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,6vw,90px);align-items:center}
+.split.rev{grid-template-columns:.95fr 1.05fr}
+.split>*{min-width:0}
+@media (max-width:900px){.split,.split.rev{grid-template-columns:1fr}.split.rev .tall{order:-1}}
+.tall{position:relative;aspect-ratio:9/14;max-height:86vh;width:100%;max-width:520px;margin-inline:auto;border-radius:300px 300px 24px 24px;overflow:hidden;background:#000}
+.tall video,.tall img{width:100%;height:116%;object-fit:cover;position:absolute;top:-8%;left:0}
+.tall-cap{position:absolute;left:22px;bottom:20px;z-index:2;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--cream);opacity:.75}
+.txt .ghost{left:-1vw;top:-.45em}
+.txt{position:relative}
+.txt .big{margin:18px 0 26px}
+.uva{background:#000;overflow:hidden}
+
+/* sommelier */
+.som-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start;margin-top:60px}
+.som-grid>*{min-width:0}
+@media (max-width:900px){.som-grid{grid-template-columns:1fr}}
+.q{margin-bottom:32px}
+.q h4{font-size:30px;margin-bottom:14px;font-weight:500}
+.q h4 span{font-style:italic;color:var(--wine);margin-right:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:13px 18px 13px 14px;border-radius:4px;border:1px solid #cdbfac;background:#fff;font-size:15px;box-shadow:0 1px 0 rgba(20,15,17,.06);transition:transform .35s var(--ease),border-color .3s,background .3s,color .3s,box-shadow .3s}
+.chip::before{content:"";width:14px;height:14px;border-radius:50%;border:1.5px solid currentColor;opacity:.45;flex:none;transition:all .3s}
+.chip:hover{border-color:var(--wine);transform:translateY(-2px);box-shadow:0 8px 18px -10px rgba(74,13,28,.5)}
+.chip:hover::before{opacity:1}
+.chip.on{background:var(--wine);color:var(--cream);border-color:var(--wine)}
+.chip.on::before{opacity:1;background:var(--cream);box-shadow:inset 0 0 0 3px var(--wine)}
+.q-wait{font-size:14px;font-style:italic;color:var(--mute2);padding:12px 0}
+.howto{font-size:13px;color:var(--mute2);margin:-6px 0 26px;display:flex;align-items:center;gap:8px}
+.howto b{color:var(--wine)}
+.planbox .howto{color:var(--mute);margin:14px 0 8px}
+.planbox .howto b{color:var(--gold2)}
+.phone{background:#0d0a0b;border-radius:44px;padding:11px;box-shadow:0 50px 90px -40px rgba(74,13,28,.6);max-width:380px;width:100%;margin-inline:auto;position:sticky;top:100px}
+.phone-in{background:#ECE5DD;border-radius:34px;overflow:hidden;height:590px;display:flex;flex-direction:column}
+.wa-top{background:#1f2c34;color:#fff;padding:16px 16px 12px;display:flex;align-items:center;gap:12px}
+.wa-av{width:38px;height:38px;border-radius:50%;background:var(--wine);display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:20px}
+.wa-top b{display:block;font-size:15px}
+.wa-top small{font-size:12px;color:#9fb3bd}
+.wa-body{flex:1;padding:16px 12px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;background:#E9E1D7}
+.msg{max-width:84%;padding:9px 12px 18px;border-radius:12px;font-size:14px;line-height:1.4;position:relative;color:#111;animation:pop .45s var(--ease) both;white-space:pre-line}
+.msg time{position:absolute;right:9px;bottom:4px;font-size:10px;color:#667}
+.msg.in{background:#fff;align-self:flex-start;border-top-left-radius:2px}
+.msg.out{background:#D9FDD3;align-self:flex-end;border-top-right-radius:2px}
+.typing{display:flex;gap:4px;padding:12px 14px;background:#fff;border-radius:12px;align-self:flex-start}
+.typing i{width:7px;height:7px;border-radius:50%;background:#999;animation:bl 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes bl{50%{opacity:.25;transform:translateY(-2px)}}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.97)}}
+.wa-foot{background:#f0f0f0;padding:10px;display:flex;gap:8px;align-items:center}
+.wa-foot div{flex:1;background:#fff;border-radius:20px;padding:10px 14px;font-size:13px;color:#888}
+.wa-foot a{width:40px;height:40px;border-radius:50%;background:#00A884;display:grid;place-items:center;color:#fff;flex:none}
+@media (max-width:900px){.phone{position:relative;top:0}}
+
+/* cava list */
+.cava{background:#000;overflow:hidden}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:34px 0 20px}
+.filters .chip{background:transparent;border-color:rgba(243,236,224,.28);color:var(--cream2);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.filters .chip:hover{border-color:var(--cream)}
+.filters .chip.on{background:var(--cream);color:#140F11;border-color:var(--cream)}
+.filters .chip.on::before{background:var(--wine);box-shadow:inset 0 0 0 3px var(--cream)}
+.rows{border-top:1px solid var(--line)}
+.row{border-bottom:1px solid var(--line);overflow:hidden}
+.row.hidden{display:none}
+.row-h{display:grid;grid-template-columns:44px 1fr auto auto;gap:18px;align-items:center;padding:22px 4px;cursor:pointer;width:100%;text-align:left;position:relative}
+.row-h::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(126,28,51,.45),rgba(126,28,51,.08));transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease);z-index:-1}
+.row{background:rgba(243,236,224,.025);transition:background .4s}
+.row:hover{background:rgba(243,236,224,.05)}
+.row:hover .row-h::before,.row.open .row-h::before{transform:scaleX(1)}
+.row-h .n{font-family:var(--display);font-size:18px;color:var(--mute)}
+.row-h h4{font-size:clamp(28px,3vw,42px);text-transform:uppercase;transition:transform .5s var(--ease)}
+.row:hover .row-h h4{transform:translateX(8px)}
+.row-h .o{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);text-align:right}
+.row-h .pl{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.row-h .pl em{font-style:normal;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
+.row-h .pl b{width:32px;height:32px;border-radius:50%;border:1px solid var(--gold);color:var(--gold2);display:grid;place-items:center;font-weight:400;font-size:18px;transition:transform .5s var(--ease),background .3s,color .3s}
+.row:hover .row-h .pl b{background:var(--gold);color:#140F11}
+.row.open .row-h .pl b{transform:rotate(45deg);background:var(--cream);color:#140F11;border-color:var(--cream)}
+.row-b{height:0;overflow:hidden}
+.row-bi{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;padding:4px 4px 30px 66px}
+.row-bi dt{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:6px}
+.row-bi dd{color:var(--cream2);font-size:15px}
+.bars{display:grid;gap:9px;font-size:12px;color:var(--mute)}
+.bar{display:grid;grid-template-columns:66px 1fr;align-items:center;gap:10px}
+.bar i{height:3px;background:rgba(243,236,224,.12);position:relative;overflow:hidden}
+.bar i::after{content:"";position:absolute;inset:0;width:var(--v);background:var(--gold)}
+@media (max-width:1100px){.row-bi{grid-template-columns:1fr 1fr;padding-left:20px}.row-h{grid-template-columns:30px 1fr auto}.row-h .o{display:none}}
+@media (max-width:760px){.row-bi{grid-template-columns:1fr;padding-left:4px}.row-h .pl em{display:none}.row-h h4{font-size:26px}}
+
+/* maridaje full bleed */
+.mar{min-height:100vh;display:flex;align-items:center;background:#000;overflow:hidden}
+.mar .bg{position:absolute;top:0;right:0;bottom:0;width:58%}
+.mar .bg video{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.mar .bg::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000 0%,rgba(0,0,0,.2) 40%,transparent 70%);z-index:1}
+.mar .wrap{position:relative;z-index:2}
+.mar .ghost{left:-1vw;top:-.5em}
+.mar .txt .big{width:max-content;max-width:calc(100vw - 40px)}
+.mar-list{display:grid;margin:30px 0 34px;max-width:440px}
+.mar-list div{display:flex;gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line);font-size:17px}
+.mar-list b{font-family:var(--display);font-size:22px;color:var(--gold2);font-weight:400;font-style:italic;min-width:110px;flex:none}
+.days{display:flex;gap:8px;margin-bottom:8px}
+.days span{padding:6px 14px;border-radius:999px;border:1px solid var(--gold);color:var(--gold);font-size:10px;font-weight:700;letter-spacing:.2em}
+@media (max-width:900px){.mar{display:block}.mar .bg{position:relative;width:100%;height:70vh}.mar .bg::before{background:linear-gradient(0deg,#000 0%,transparent 50%)}.mar .wrap{padding:0 0 100px}}
+
+/* eventos */
+.ev{background:var(--ink)}
+.evf{display:grid;grid-template-columns:.8fr 1.2fr;gap:0;margin-top:56px;border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.evf>*{min-width:0}
+@media (max-width:900px){.evf{grid-template-columns:1fr}}
+.evf-v{position:relative;min-height:520px;background:#000}
+.evf-v video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
+.evf-v .t{position:absolute;left:28px;bottom:26px;z-index:2}
+.evf-v .t h3{font-size:clamp(64px,7vw,100px);text-transform:uppercase;line-height:.85}
+.evf-v .t h3 em{display:block;font-size:.5em;font-style:italic;text-transform:none;color:var(--gold2)}
+.evf-v::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.8),transparent 55%)}
+.evf-i{padding:clamp(28px,4vw,54px);display:flex;flex-direction:column;gap:22px;justify-content:center;background:var(--ink2)}
+.evf-i h3{font-size:clamp(34px,3.4vw,50px)}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.count div{border:1px solid var(--line);border-radius:18px;padding:16px 6px;text-align:center}
+.count b{font-family:var(--display);font-weight:400;font-size:clamp(38px,4vw,56px);display:block;line-height:1}
+.count small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.cupo{font-size:13px;color:var(--mute)}
+.cupo i{display:block;height:3px;background:rgba(243,236,224,.12);margin-top:10px;overflow:hidden}
+.cupo i::after{content:"";display:block;height:100%;width:78%;background:linear-gradient(90deg,var(--gold),var(--wine2))}
+.ev-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0;margin-top:40px;border-top:1px solid var(--line)}
+.evi{padding:30px 26px 30px 0;display:flex;flex-direction:column;gap:12px;border-bottom:1px solid var(--line)}
+.evi .when{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.evi h4{font-size:34px;text-transform:uppercase}
+.evi p{color:var(--mute);font-size:15px}
+.evi .btn{margin-top:auto;align-self:flex-start;padding:11px 18px;font-size:11px}
+
+/* circulo */
+.circ .ghost{right:-1vw;top:-.3em}
+.circ-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);margin-top:60px;align-items:start}
+.circ-grid>*{min-width:0}
+@media (max-width:900px){.circ-grid{grid-template-columns:1fr}}
+.step{display:grid;grid-template-columns:70px 1fr;gap:16px;padding:24px 0;border-bottom:1px solid #d8ccb9}
+.step b{font-family:var(--display);font-size:54px;line-height:.9;color:var(--wine);font-weight:400;font-style:italic}
+.step h4{font-family:var(--text);font-size:17px;font-weight:700;margin-bottom:4px;line-height:1.3}
+.step p{color:var(--mute2);font-size:15px}
+.planbox{background:#140F11;color:var(--cream);border-radius:28px;padding:clamp(26px,3vw,40px);position:relative;overflow:hidden}
+.planbox img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}
+.planbox>*:not(img){position:relative}
+.cream-s .planbox .eyebrow{color:var(--gold)}.cream-s .planbox .demo-tag{color:var(--gold);border-color:var(--gold)}
+.planbox .chip{background:rgba(0,0,0,.35);border-color:rgba(243,236,224,.3);color:var(--cream)}
+.planbox .chip:hover{border-color:var(--cream)}
+.planbox .chip.on{background:var(--cream);color:#140F11;border-color:var(--cream)}
+.planbox .chip.on::before{background:var(--wine);box-shadow:inset 0 0 0 3px var(--cream)}
+.plans{display:flex;gap:10px;margin:18px 0;flex-wrap:wrap}
+.plan-out{font-family:var(--display);font-size:clamp(30px,3vw,40px);min-height:90px;margin:14px 0 20px;line-height:1.05}
+.plan-out small{display:block;font-family:var(--text);font-size:13px;color:var(--mute);margin-top:8px}
+
+/* reviews */
+.resenas{background:var(--wine3);text-align:center;overflow:hidden}
+.score{font-family:var(--display);font-weight:400;font-size:clamp(150px,24vw,320px);line-height:.85;color:var(--cream)}
+.stars{display:flex;justify-content:center;gap:8px;margin:18px 0 8px;color:var(--gold2);font-size:26px;letter-spacing:4px}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:70px;text-align:left}
+@media (max-width:760px){.quotes{grid-template-columns:1fr}}
+.quote{padding:36px;border-radius:24px;border:1px solid rgba(243,236,224,.18)}
+.quote p{font-family:var(--display);font-size:clamp(28px,2.8vw,38px);line-height:1.1;font-style:italic}
+.quote small{display:block;margin-top:20px;color:#d6b9c0;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+
+/* empresas */
+.emp-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.emp-grid>*{min-width:0}
+@media (max-width:900px){.emp-grid{grid-template-columns:1fr}}
+form.emp-form{background:#fff;border-radius:28px;padding:30px;display:grid;gap:14px;box-shadow:0 40px 70px -50px rgba(74,13,28,.5)}
+.emp-form label{font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--mute2);display:grid;gap:7px}
+.emp-form input,.emp-form select{font:inherit;font-size:16px;padding:14px 16px;border-radius:14px;border:1px solid #ddd2c0;background:#FBF8F2;color:#140F11;letter-spacing:0;text-transform:none}
+.emp-form .r2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:500px){.emp-form .r2{grid-template-columns:1fr}form.emp-form{padding:22px}}
+
+/* visita */
+.visit-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;margin-top:56px}
+.visit-grid>*{min-width:0}
+@media (max-width:900px){.visit-grid{grid-template-columns:1fr}}
+.vinfo>div{padding:0 0 20px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+.vinfo dt{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;font-weight:700}
+.vinfo dd{font-family:var(--display);font-size:30px;line-height:1.1}
+.vinfo dd small{display:block;font-family:var(--text);font-size:13px;color:var(--mute);margin-top:4px}
+.map{border-radius:28px;overflow:hidden;min-height:440px;filter:grayscale(1) invert(.92) contrast(.9) sepia(.15)}
+.map iframe{width:100%;height:100%;min-height:440px;border:0}
+
+footer{padding:90px 0 40px;background:#000;border-top:1px solid var(--line);overflow:hidden}
+.foot-big{font-family:var(--display);font-size:clamp(100px,25vw,360px);font-weight:500;letter-spacing:.1em;line-height:.8;text-align:center;color:transparent;-webkit-text-stroke:1px rgba(243,236,224,.2)}
+.foot-row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-top:40px;color:var(--mute);font-size:12px}
+
+/* floating */
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:70;width:58px;height:58px;border-radius:50%;background:#00A884;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.6);transition:transform .4s var(--ease)}
+.wa-float:hover{transform:scale(1.08)}
+.pm-toggle{position:fixed;left:18px;bottom:18px;z-index:70;display:flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border-radius:999px;background:rgba(20,16,18,.86);backdrop-filter:blur(10px);border:1px solid var(--line);font-size:12px;font-weight:700;letter-spacing:.04em}
+.pm-toggle .sw{width:36px;height:20px;border-radius:20px;background:rgba(243,236,224,.2);position:relative;transition:background .3s}
+.pm-toggle .sw::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:var(--cream);transition:transform .3s var(--ease)}
+body.pm .pm-toggle .sw{background:var(--gold)}
+body.pm .pm-toggle .sw::after{transform:translateX(16px)}
+.pin{position:absolute;top:96px;right:16px;z-index:20;display:none;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:var(--gold);color:#140F11;font-size:12px;font-weight:700;box-shadow:0 10px 30px -10px rgba(0,0,0,.7);animation:pinb 2s infinite}
+.pin::before{content:"?";width:20px;height:20px;border-radius:50%;background:#140F11;color:var(--gold);display:grid;place-items:center;font-size:12px}
+@keyframes pinb{50%{transform:translateY(-3px)}}
+body.pm .pin{display:inline-flex}
+.hero .pin{position:absolute;top:96px}
+.sheet{position:fixed;inset:0;z-index:250;display:grid;place-items:center;padding:16px;background:rgba(0,0,0,.6);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .35s}
+.sheet.open{opacity:1;pointer-events:auto}
+.sheet-card{background:var(--cream);color:#140F11;border-radius:28px;padding:32px;max-width:520px;width:100%;transform:translateY(20px) scale(.98);transition:transform .5s var(--ease);max-height:88vh;overflow:auto}
+.sheet.open .sheet-card{transform:none}
+.sheet-card .eyebrow{color:var(--wine)}
+.sheet-card h3{font-size:40px;margin:8px 0 14px}
+.sheet-card ul{margin:0 0 16px 18px;color:var(--mute2)}
+.sheet-card li{margin-bottom:7px}
+.sheet-card .svc{display:inline-block;background:#140F11;color:var(--gold2);padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;margin:0 6px 6px 0}
+.sheet-card .close{margin-top:12px}
+.sheet-card label{display:grid;gap:6px;font-size:13px;font-weight:700;margin-bottom:12px}
+.sheet-card input,.sheet-card select{font:inherit;padding:12px 14px;border-radius:12px;border:1px solid #d6cbb8;background:#fff}
+.ok{display:none;padding:16px;border-radius:16px;background:#e7f4ea;color:#1d5b33;font-size:14px;margin-bottom:12px}
+
+.rv{opacity:0;transform:translateY(50px)}
+.sl .ln{display:block;overflow:hidden;padding-bottom:.05em}
+.sl .ln>span{display:inline-block;transform:translateY(110%)}
+
+@media (prefers-reduced-motion:reduce){
+  .mq-track,.wave svg,.pin{animation:none}
+  .rv{opacity:1;transform:none}
+  .sl .ln>span{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="cursor" aria-hidden="true"></div>
+<div class="demo-bar">Demo · Propuesta de <b>ProNux</b> para BACO</div>
+
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="logo" data-hover>BACO<small>ALMACÉN DE VINOS</small></a>
+    <nav class="nav-links">
+      <a href="#casa">La casa</a><a href="#sommelier">Sommelier</a><a href="#cava">La cava</a><a href="#maridaje">Maridaje</a><a href="#eventos">Eventos</a><a href="#circulo">Círculo</a>
+    </nav>
+    <a class="btn btn-gold nav-cta" href="https://wa.me/5491140514561" target="_blank" rel="noopener">Escribile a Gaby</a>
+    <button class="burger" id="burger" aria-label="Abrir menú"><i></i></button>
+  </div>
+</header>
+<div class="mmenu" id="mmenu">
+  <a href="#casa">La casa</a><a href="#sommelier">Sommelier</a><a href="#cava">La cava</a><a href="#maridaje">Maridaje</a><a href="#eventos">Eventos</a><a href="#circulo">Círculo</a><a href="#visita">Visitanos</a>
+</div>
+
+<nav class="sidex" id="sidex" aria-hidden="true">
+  <a href="#top" data-s="top">01<i></i></a><a href="#casa" data-s="casa">02<i></i></a><a href="#uva" data-s="uva">03<i></i></a><a href="#cava" data-s="cava">04<i></i></a><a href="#maridaje" data-s="maridaje">05<i></i></a><a href="#eventos" data-s="eventos">06<i></i></a><a href="#circulo" data-s="circulo">07<i></i></a>
+</nav>
+
+<main id="top">
+<!-- 01 HERO -->
+<section class="hero" id="hero" data-sec="top">
+  <button class="pin" data-explain="hero">¿Qué es esto?</button>
+  <div class="stage">
+    <div class="hero-glow"></div>
+    <div class="hero-vid"><video id="heroVid" src="videos/hero-scrub.mp4" muted playsinline preload="auto" poster="videos/hero.jpg"></video></div>
+    <div class="hero-text">
+      <div class="hslide" data-i="0">
+        <span class="num">01</span>
+        <span class="eyebrow">Vinos boutique · Remedios de Escalada</span>
+        <h1 class="big"><span class="ln"><span>Servilo</span></span><span class="ln"><span><em>despacio</em></span></span></h1>
+        <p class="lead">Cada botella de BACO pasó antes por las manos de un sommelier. Bajá y mirá cómo se llena la copa.</p>
+      </div>
+      <div class="hslide" data-i="1" style="opacity:0">
+        <span class="num">02</span>
+        <span class="eyebrow">El criterio</span>
+        <h2 class="big"><span class="ln"><span>Elegido</span></span><span class="ln"><span><em>uno por uno</em></span></span></h2>
+        <p class="lead">Nada de góndolas infinitas. Botellas de bodegas chicas, whiskys, licores y aperitivos que valen lo que salen.</p>
+      </div>
+      <div class="hslide" data-i="2" style="opacity:0">
+        <span class="num">03</span>
+        <span class="eyebrow">Desde 2018</span>
+        <h2 class="big"><span class="ln"><span>Dejalo</span></span><span class="ln"><span><em>respirar</em></span></span></h2>
+        <p class="lead">Contanos qué vas a comer y te decimos qué abrir. En el local o por WhatsApp.</p>
+        <div class="btns"><a href="#sommelier" class="btn btn-gold">Que me recomienden <span class="ar">→</span></a><a href="#cava" class="btn btn-line">Ver la cava</a></div>
+      </div>
+    </div>
+    <div class="hero-bottom"><div class="dots" id="dots"><i class="on"></i><i></i><i></i></div><span>Bajá despacio</span><div class="hprog"><b id="hprog"></b></div></div>
+  </div>
+</section>
+
+<div class="wave-wrap" id="waveWrap">
+  <div class="wave" aria-hidden="true">
+    <svg class="w2" viewBox="0 0 2880 160" preserveAspectRatio="none"><path fill="#7E1C33" d="M0,90 C240,30 480,150 720,90 C960,30 1200,150 1440,90 C1680,30 1920,150 2160,90 C2400,30 2640,150 2880,90 L2880,160 L0,160 Z"/></svg>
+    <svg viewBox="0 0 2880 160" preserveAspectRatio="none"><path fill="#4A0D1C" d="M0,110 C320,50 400,160 720,110 C1040,60 1120,160 1440,110 C1760,50 1840,160 2160,110 C2480,60 2560,160 2880,110 L2880,160 L0,160 Z"/></svg>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="mq-track" id="mq"></div></div>
+</div>
+
+<!-- 02 LA CASA -->
+<section class="casa pad" id="casa" data-sec="casa">
+  <button class="pin" data-explain="casa">¿Qué es esto?</button>
+  <div class="bg"><video class="lazyv" data-src="videos/8292.mp4" muted loop playsinline poster="videos/8292.jpg"></video></div>
+  <div class="wrap">
+    <span class="ghost">02</span>
+    <p class="eyebrow">La casa</p>
+    <p class="manif" id="manif">BACO es un almacén de vinos de barrio con alma de vinoteca. Acá no hay góndolas infinitas: hay botellas elegidas, un sommelier que te pregunta qué vas a cocinar y una mesa donde los viernes se prueba, se charla y se vuelve.</p>
+    <div class="stats">
+      <div class="stat"><b data-count="4.7" data-dec="1">0</b><span>estrellas en Google</span></div>
+      <div class="stat"><b data-count="118">0</b><span>reseñas</span></div>
+      <div class="stat"><b data-count="2018" data-plain="1">0</b><span>abrimos la puerta</span></div>
+      <div class="stat"><b data-count="2363">0</b><span>en Instagram</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 DE LA UVA -->
+<section class="uva pad" id="uva" data-sec="uva">
+  <div class="wrap split">
+    <div class="txt">
+      <span class="ghost">03</span>
+      <p class="eyebrow">Sommelier BACO</p>
+      <h2 class="big sl">De la uva<br><em>a tu copa</em></h2>
+      <p class="lead">Gaby es sommelier y elige cada etiqueta. Ahora su criterio también atiende cuando el local está cerrado: un asistente que conoce la cava y te recomienda por WhatsApp a cualquier hora.</p>
+      <a href="#sommelier" class="btn btn-line" style="margin-top:34px">Probalo acá abajo <span class="ar">↓</span></a>
+    </div>
+    <div class="tall rv" id="tallUva"><video class="lazyv" data-src="videos/22744.mp4" muted loop playsinline poster="videos/22744.jpg"></video><span class="tall-cap">Malbec · Cosecha</span></div>
+  </div>
+</section>
+
+<!-- SOMMELIER interactive -->
+<section class="cream-s pad" id="sommelier">
+  <button class="pin" data-explain="sommelier">¿Qué es esto?</button>
+  <div class="wrap">
+    <p class="eyebrow">Probalo · 3 preguntas</p>
+    <h2 class="big sl" style="margin-top:18px">Decinos qué comés.<br><em>Te decimos qué abrir.</em></h2>
+    <div class="som-grid">
+      <div>
+        <p class="howto">👉 <span>Tocá <b>una opción en cada pregunta</b>. La respuesta aparece en el celular.</span></p>
+        <div class="q" id="q1"><h4><span>i.</span>¿Para qué lo buscás?</h4><div class="chips">
+          <button class="chip" data-v="comer">Para acompañar una comida</button><button class="chip" data-v="regalo">Para regalar</button><button class="chip" data-v="brindis">Para brindar o festejar</button><button class="chip" data-v="tomar">Para tomar algo rico, sin comida</button></div></div>
+        <div class="q" id="q2"><h4><span>ii.</span><b id="q2t" style="font-weight:inherit">Contanos un poco más</b></h4><div class="chips" id="q2c"><p class="q-wait">Primero elegí una opción en la pregunta i.</p></div></div>
+        <div class="q" id="q3"><h4><span>iii.</span>¿Cuánto querés gastar?</h4><div class="chips">
+          <button class="chip" data-v="1">Algo rico y accesible</button><button class="chip" data-v="2">Un buen vino</button><button class="chip" data-v="3">Tirar la casa por la ventana</button></div></div>
+        <span class="demo-tag">Demo · recomendaciones de ejemplo</span>
+      </div>
+      <div class="phone">
+        <div class="phone-in">
+          <div class="wa-top"><div class="wa-av">B</div><div><b>BACO Almacén de Vinos</b><small id="waStatus">en línea</small></div></div>
+          <div class="wa-body" id="waBody"></div>
+          <div class="wa-foot"><div>Escribí un mensaje</div><a id="waGo" href="https://wa.me/5491140514561" target="_blank" rel="noopener" aria-label="Seguir en WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 LA CAVA -->
+<section class="cava pad" id="cava" data-sec="cava">
+  <button class="pin" data-explain="cava">¿Qué es esto?</button>
+  <div class="wrap split rev">
+    <div class="tall rv"><video class="lazyv" data-src="videos/22745.mp4" muted loop playsinline poster="videos/22745.jpg"></video><span class="tall-cap">Descorchá</span></div>
+    <div class="txt">
+      <span class="ghost">04</span>
+      <p class="eyebrow">La cava</p>
+      <h2 class="big sl">Descorchá<br><em>algo distinto</em></h2>
+      <span class="demo-tag">Etiquetas de ejemplo · se cargan las reales</span>
+      <div class="filters" id="filters"><button class="chip on" data-f="all">Todo</button><button class="chip" data-f="tinto">Tintos</button><button class="chip" data-f="blanco">Blancos</button><button class="chip" data-f="espumante">Espumantes</button><button class="chip" data-f="destilado">Whisky y más</button></div>
+      <p class="hint"><i>↓</i>Tocá un vino para ver su ficha</p>
+      <div class="rows" id="rows"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 MARIDAJE -->
+<section class="mar" id="maridaje" data-sec="maridaje">
+  <button class="pin" data-explain="maridaje">¿Qué es esto?</button>
+  <div class="bg"><video class="lazyv" data-src="videos/22746.mp4" muted loop playsinline poster="videos/22746.jpg"></video></div>
+  <div class="wrap pad">
+    <div class="txt" style="max-width:560px">
+      <span class="ghost">05</span>
+      <div class="days"><span>VIERNES</span><span>SÁBADOS</span></div>
+      <h2 class="big sl" style="margin:20px 0 24px">Maridaje<br><em>en casa</em></h2>
+      <p class="lead">Cada semana el chef y el sommelier arman un menú distinto con el vino que lo acompaña. Pedís hasta el jueves y lo retirás el viernes o el sábado.</p>
+      <div class="mar-list"><div><b>Esta semana</b>Carré de cerdo con cebollas caramelizadas a la cerveza negra, al disco, con papas al horno</div><div><b>Incluye</b>Menú para 2 + vino + pan</div><div><b>Valor</b>$38.000 la cena completa</div></div>
+      <p class="hint" style="color:var(--mute)">Semanas anteriores: lasagna de pollo y espinaca · chop suey de pollo · pollo a la crema de puerros · bondiola al disco · ensalada de camarones con maracuyá</p>
+      <a class="btn btn-gold" href="https://wa.me/5491140514561?text=Hola%20Gaby!%20Quiero%20reservar%20el%20Maridaje%20en%20casa%20de%20esta%20semana" target="_blank" rel="noopener">Reservar el de esta semana <span class="ar">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 06 EVENTOS -->
+<section class="ev pad" id="eventos" data-sec="eventos">
+  <button class="pin" data-explain="eventos">¿Qué es esto?</button>
+  <div class="wrap">
+    <div class="txt"><span class="ghost">06</span>
+      <p class="eyebrow">Agenda</p>
+      <h2 class="big sl" style="margin-top:18px">Acá el vino<br><em>se comparte</em></h2>
+    </div>
+    <div class="evf rv">
+      <div class="evf-v"><video class="lazyv" data-src="videos/41259.mp4" muted loop playsinline poster="videos/41259.jpg"></video><div class="t"><h3>BACO<em>Fest 3</em></h3></div></div>
+      <div class="evf-i">
+        <p class="eyebrow">Próximo evento</p>
+        <h3>Viernes 27 de noviembre · 21 h</h3>
+        <p style="color:var(--mute);font-size:15px">La feria de vinos más grande de zona sur: más de 10 bodegas y más de 50 etiquetas para probar. Salón Mi Casita, Marco Avellaneda 690. Entrada $45.000 con copa de regalo y 2 empanadas. Música y pista de baile.</p>
+        <div class="count" id="count"><div><b>00</b><small>días</small></div><div><b>00</b><small>horas</small></div><div><b>00</b><small>min</small></div><div><b>00</b><small>seg</small></div></div>
+        <div class="cupo"><span id="cupoTxt">Entradas limitadas · quedan pocas (ejemplo)</span><i></i></div>
+        <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><button class="btn btn-gold" data-reserve="BACO Fest 3">Sacar mi entrada <span class="ar">→</span></button><span class="demo-tag">Cupo y pago online: demo</span></div>
+      </div>
+    </div>
+    <div class="ev-list">
+      <article class="evi rv"><span class="when">Fecha a confirmar</span><h4>Vinos en la Biblio</h4><p>En la Biblioteca Alberdi: 4 etiquetas y 4 pasos. $35.000 por persona.</p><button class="btn btn-line" data-reserve="Vinos en la Biblio">Avisame</button></article>
+      <article class="evi rv"><span class="when">Viajes · 7 ediciones</span><h4>Baco Tour</h4><p>Viajes de vinos con todo organizado, junto a Otra Vuelta Viajes. Ya fueron a Jujuy, la Ruta del Queso y San Rafael, durmiendo en un hotel bodega.</p><button class="btn btn-line" data-reserve="Baco Tour 2027">Quiero el próximo</button></article>
+      <article class="evi rv"><span class="when">Partidos y noches especiales</span><h4>Pantalla gigante</h4><p>Los partidos importantes se ven en BACO, con cerveza tirada, tragos, sándwiches y pizzetas.</p><button class="btn btn-line" data-reserve="Próximo partido en BACO">Avisame</button></article>
+    </div>
+  </div>
+</section>
+
+<!-- 07 CÍRCULO -->
+<section class="cream-s pad circ" id="circulo" data-sec="circulo">
+  <button class="pin" data-explain="circulo">¿Qué es esto?</button>
+  <div class="wrap" style="position:relative">
+    <span class="ghost">07</span>
+    <p class="eyebrow">Idea · Suscripción mensual</p>
+    <h2 class="big sl" style="margin-top:18px">Círculo<br><em>BACO</em></h2>
+    <p class="lead" style="margin-top:24px">Todos los meses, una caja con vinos elegidos por el sommelier. Llega con la ficha de cada botella para que sepas qué estás tomando y con qué acompañarlo.</p>
+    <div class="circ-grid">
+      <div>
+        <div class="step"><b>i.</b><div><h4>Elegís tu caja</h4><p>Cuántas botellas y qué estilo te gusta.</p></div></div>
+        <div class="step"><b>ii.</b><div><h4>Se cobra solo cada mes</h4><p>Con Mercado Pago. Pausás o te das de baja con un mensaje.</p></div></div>
+        <div class="step"><b>iii.</b><div><h4>Retirás o te la llevamos</h4><p>Con la ficha de cata de cada vino y una sugerencia para la mesa.</p></div></div>
+      </div>
+      <div class="planbox rv">
+        <img src="videos/22746.jpg" alt="">
+        <p class="eyebrow">Armá tu caja</p>
+        <p class="howto">Elegí <b>cuántas botellas</b> y <b>qué estilo</b>:</p>
+        <div class="plans" id="plans"><button class="chip on" data-p="2">2 botellas</button><button class="chip" data-p="3">3 botellas</button><button class="chip" data-p="6">6 botellas</button></div>
+        <div class="plans" id="styles" style="margin-top:0"><button class="chip on" data-s="Solo tintos">Solo tintos</button><button class="chip" data-s="Mix de estilos">Mix</button><button class="chip" data-s="Sorpresa del sommelier">Que elija Gaby</button></div>
+        <div class="plan-out" id="planOut"></div>
+        <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><button class="btn btn-gold" data-reserve="Círculo BACO">Quiero sumarme <span class="ar">→</span></button><span class="demo-tag">Precio a definir</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEÑAS -->
+<section class="resenas pad">
+  <button class="pin" data-explain="resenas">¿Qué es esto?</button>
+  <div class="wrap">
+    <p class="eyebrow">Lo que dicen en Google</p>
+    <div class="score" data-count="4.7" data-dec="1">0</div>
+    <div class="stars">★★★★★</div>
+    <p style="color:#d6b9c0;letter-spacing:.2em;font-size:12px;text-transform:uppercase">118 reseñas</p>
+    <div class="quotes">
+      <div class="quote rv"><p>“El mejor lugar para comprar vinos en Remedios de Escalada y alrededores.”</p><small>Reseña en Google Maps</small></div>
+      <div class="quote rv"><p>“El propietario asesora muy bien.”</p><small>Reseña en Google Maps</small></div>
+    </div>
+    <a class="btn btn-line" style="margin-top:44px" href="https://www.google.com/maps/search/?api=1&query=Coronel+Beltr%C3%A1n+338+Remedios+de+Escalada" target="_blank" rel="noopener">Dejanos tu reseña <span class="ar">→</span></a>
+  </div>
+</section>
+
+<!-- EMPRESAS -->
+<section class="cream-s pad" id="empresas">
+  <button class="pin" data-explain="empresas">¿Qué es esto?</button>
+  <div class="wrap emp-grid">
+    <div>
+      <p class="eyebrow">Fin de año · Regalería</p>
+      <h2 class="big sl" style="margin:18px 0 26px">Regalos que<br><em>se recuerdan</em></h2>
+      <p class="lead">Cajas para empresas, clientes y equipos. Decinos cuántas y para quiénes, y te armamos una propuesta con vinos, espumantes o whiskys.</p>
+    </div>
+    <form class="emp-form rv" id="empForm">
+      <label>Empresa o nombre<input name="emp" required placeholder="Ej: Estudio contable"></label>
+      <div class="r2"><label>Cantidad de cajas<input name="cant" type="number" min="1" required placeholder="20"></label>
+      <label>Presupuesto por caja<select name="pres"><option>Accesible</option><option>Intermedio</option><option>Premium</option></select></label></div>
+      <label>¿Qué te gustaría incluir?<select name="tipo"><option>Vinos</option><option>Espumantes</option><option>Whisky</option><option>Mezcla, que elija BACO</option></select></label>
+      <button class="btn btn-wine" type="submit" style="justify-content:center">Pedir propuesta por WhatsApp <span class="ar">→</span></button>
+    </form>
+  </div>
+</section>
+
+<!-- VISITA -->
+<section class="pad" id="visita" style="background:#000">
+  <div class="wrap">
+    <p class="eyebrow">Visitanos</p>
+    <h2 class="big sl" style="margin-top:18px">Pasá,<br><em>que te esperamos</em></h2>
+    <div class="visit-grid">
+      <dl class="vinfo">
+        <div><dt>Dirección</dt><dd>Cnel. Beltrán 338<small>Remedios de Escalada, Lanús</small></dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5491140514561" target="_blank" rel="noopener">11 4051-4561</a><small>Teléfono fijo: 6089-3182</small></dd></div>
+        <div><dt>Horarios</dt><dd>A confirmar<small>Se cargan los horarios reales del local</small></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/almacen_de_vinos_escalada/" target="_blank" rel="noopener">@almacen_de_vinos_escalada</a><small>Retiro en el local y envíos a domicilio</small></dd></div>
+      </dl>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&query=Coronel+Beltr%C3%A1n+338+Remedios+de+Escalada" target="_blank" rel="noopener" style="filter:none;display:grid;place-items:center;text-align:center;background:var(--ink2);border:1px solid var(--line);padding:40px"><div><p class="eyebrow">Cómo llegar</p><p style="font-family:var(--display);font-size:clamp(34px,4vw,52px);line-height:1.05;margin:16px 0 26px">Cnel. Beltrán 338<br><em style="color:var(--gold2)">Remedios de Escalada</em></p><span class="btn btn-gold">Abrir en Google Maps <span class="ar">→</span></span></div></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-big">BACO</div>
+    <div class="foot-row"><span>BACO Almacén de Vinos · Cnel. Beltrán 338, Remedios de Escalada</span><span>Beber con moderación. Prohibida su venta a menores de 18 años.</span><span>Web por ProNux</span></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5491140514561" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+</a>
+<button class="pm-toggle" id="pmToggle" aria-pressed="false"><span class="sw"></span>Modo presentación</button>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true"><div class="sheet-card" id="sheetCard"></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(function(){
+const WA='5491140514561';
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
+gsap.registerPlugin(ScrollTrigger);
+
+/* smooth scroll */
+let lenis=null;
+if(!reduce&&window.Lenis){lenis=new Lenis({lerp:.13});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);lenis.stop();}
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=$(a.getAttribute('href'));if(!t)return;e.preventDefault();$('#mmenu').classList.remove('open');lenis?lenis.scrollTo(t,{duration:1.8}):t.scrollIntoView({behavior:'smooth'})}));
+
+/* gate */
+const heroVid=$('#heroVid');
+function unlockVideo(){ // iOS needs a gesture before seeking
+  const p=heroVid.play(); if(p&&p.then) p.then(()=>heroVid.pause()).catch(()=>{});
+}
+lenis&&lenis.start(); setTimeout(intro,60);
+addEventListener('touchstart',unlockVideo,{once:true,passive:true});
+
+/* cursor */
+if(matchMedia('(hover:hover) and (pointer:fine)').matches){const c=$('.cursor');const x=gsap.quickTo(c,'x',{duration:.3,ease:'power3'}),y=gsap.quickTo(c,'y',{duration:.3,ease:'power3'});addEventListener('mousemove',e=>{x(e.clientX);y(e.clientY)});document.addEventListener('mouseover',e=>c.classList.toggle('big',!!e.target.closest('a,button,.row-h')))}
+
+/* nav */
+let lastY=0;
+addEventListener('scroll',()=>{$('#nav').classList.toggle('solid',scrollY>60)},{passive:true});
+$('#burger').onclick=()=>$('#mmenu').classList.toggle('open');
+
+/* side index */
+$$('[data-sec]').forEach(s=>ScrollTrigger.create({trigger:s,start:'top 50%',end:'bottom 50%',onToggle:st=>{if(st.isActive){$$('#sidex a').forEach(a=>a.classList.toggle('on',a.dataset.s===s.dataset.sec))}}}));
+
+/* split lines */
+$$('.sl').forEach(h=>{h.innerHTML=h.innerHTML.split(/<br\s*\/?>/i).map(l=>`<span class="ln"><span>${l}</span></span>`).join('');
+  if(!reduce) gsap.to($$('.ln>span',h),{y:0,duration:1.3,ease:'expo.out',stagger:.12,scrollTrigger:{trigger:h,start:'top 86%'}});});
+
+/* HERO: scroll-scrubbed video */
+const slides=$$('.hslide'), dots=$$('#dots i');
+function intro(){ if(reduce) return;
+  gsap.from('.hero-vid',{opacity:0,scale:1.08,duration:2.2,ease:'expo.out'});
+  gsap.from($$('.hslide[data-i="0"] .ln>span'),{yPercent:110,duration:1.4,ease:'expo.out',stagger:.12,delay:.2});
+  gsap.from($$('.hslide[data-i="0"] .eyebrow, .hslide[data-i="0"] .lead'),{opacity:0,y:20,duration:1.2,delay:.6,stagger:.1});
+  gsap.from('.hslide[data-i="0"] .num',{opacity:0,x:-40,duration:1.6,ease:'expo.out',delay:.3});
+}
+let target=0,cur=0,dur=0,current=0;
+heroVid.addEventListener('loadedmetadata',()=>{dur=heroVid.duration});
+// load fully into memory so scrubbing works on any server
+if(!reduce && location.protocol!=='file:'){fetch(heroVid.getAttribute('src')).then(r=>r.ok?r.blob():null).then(b=>{if(b){dur=0;heroVid.src=URL.createObjectURL(b);heroVid.load()}}).catch(()=>{})}
+if(heroVid.readyState>=1) dur=heroVid.duration;
+function showSlide(i){ if(i===current) return; const prev=slides[current], next=slides[i]; current=i;
+  dots.forEach((d,k)=>d.classList.toggle('on',k===i));
+  gsap.to(prev,{opacity:0,y:-30,duration:.5,ease:'power2.in',overwrite:true});
+  gsap.fromTo(next,{opacity:1,y:0},{opacity:1,y:0,duration:.01,overwrite:true});
+  gsap.fromTo($$('.ln>span',next),{yPercent:110},{yPercent:0,duration:1.1,ease:'expo.out',stagger:.1,overwrite:true});
+  gsap.fromTo($$('.eyebrow,.lead,.btns',next),{opacity:0,y:20},{opacity:1,y:0,duration:.9,delay:.25,stagger:.08,overwrite:true});
+  gsap.fromTo($('.num',next),{opacity:0,x:-40},{opacity:1,x:0,duration:1.2,ease:'expo.out',overwrite:true});
+}
+if(!reduce){
+  ScrollTrigger.create({trigger:'#hero',start:'top top',end:'bottom bottom',scrub:true,onUpdate:s=>{
+    target=s.progress; $('#hprog').style.transform=`scaleX(${s.progress})`;
+    showSlide(s.progress<.33?0:s.progress<.66?1:2);
+  }});
+  gsap.to('.hero-vid',{scale:1.06,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom bottom',scrub:true}});
+  gsap.ticker.add(()=>{ if(!dur) return; cur+= (target-cur)*.12; const t=Math.min(dur-.05,cur*dur*.97); if(Math.abs(heroVid.currentTime-t)>.012){ try{heroVid.currentTime=t}catch(e){} } });
+}else{ heroVid.loop=true; heroVid.play().catch(()=>{}); slides.forEach((s,i)=>s.style.opacity=i===2?1:0); }
+
+/* marquee */
+const mq=['Malbec','<b>✦</b>','<span class="o">Cabernet Franc</span>','<b>✦</b>','Espumantes','<b>✦</b>','<span class="o">Whisky</span>','<b>✦</b>','Aperitivos','<b>✦</b>','<span class="o">Cerveza artesanal</span>','<b>✦</b>','Degustaciones','<b>✦</b>','<span class="o">Regalería</span>','<b>✦</b>'];
+$('#mq').innerHTML=[...mq,...mq].map(t=>t.startsWith('<')?t:`<span>${t}</span>`).join('');
+if(!reduce) gsap.fromTo('.wave',{height:40},{height:180,ease:'none',scrollTrigger:{trigger:'#waveWrap',start:'top bottom',end:'top 30%',scrub:true}});
+
+/* lazy videos: play when visible */
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src){v.src=v.dataset.src}v.play().catch(()=>{})}else{v.pause()}}),{rootMargin:'200px'});
+$$('video.lazyv').forEach(v=>io.observe(v));
+
+/* parallax on tall frames + bg */
+if(!reduce){
+  $$('.tall video').forEach(v=>gsap.fromTo(v,{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:v.parentElement,start:'top bottom',end:'bottom top',scrub:true}}));
+  $$('.tall').forEach(t=>gsap.fromTo(t,{clipPath:'inset(18% 10% 18% 10% round 300px 300px 24px 24px)'},{clipPath:'inset(0% 0% 0% 0% round 300px 300px 24px 24px)',ease:'none',scrollTrigger:{trigger:t,start:'top 95%',end:'top 35%',scrub:true}}));
+  gsap.fromTo('.casa .bg video',{yPercent:-10},{yPercent:0,ease:'none',scrollTrigger:{trigger:'.casa',start:'top bottom',end:'bottom top',scrub:true}});
+  gsap.fromTo('.mar .bg',{clipPath:'inset(0 0 0 100%)'},{clipPath:'inset(0 0 0 0%)',ease:'power2.out',scrollTrigger:{trigger:'.mar',start:'top 75%',end:'top 15%',scrub:true}});
+  $$('.ghost').forEach(g=>gsap.fromTo(g,{yPercent:30},{yPercent:-30,ease:'none',scrollTrigger:{trigger:g.parentElement,start:'top bottom',end:'bottom top',scrub:true}}));
+}
+
+/* manifesto */
+const man=$('#manif');man.innerHTML=man.textContent.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ');const ws=$$('.w',man);
+if(reduce) ws.forEach(w=>w.style.opacity=1); else ScrollTrigger.create({trigger:man,start:'top 80%',end:'bottom 40%',scrub:true,onUpdate:s=>{const n=Math.round(s.progress*ws.length);ws.forEach((w,i)=>w.style.opacity=i<n?1:.18)}});
+
+/* counters */
+$$('[data-count]').forEach(el=>{const end=+el.dataset.count,dec=+el.dataset.dec||0,o={v:0};const f=v=>dec?v.toFixed(dec).replace('.',','):(el.dataset.plain?Math.round(v):Math.round(v).toLocaleString('es-AR'));
+  if(reduce){el.textContent=f(end);return}ScrollTrigger.create({trigger:el,start:'top 88%',once:true,onEnter:()=>gsap.to(o,{v:end,duration:2.2,ease:'power3.out',onUpdate:()=>el.textContent=f(o.v)})})});
+
+/* sommelier */
+/* i. para qué -> ii. depende de i. -> iii. presupuesto */
+const FLOW={
+ comer:{t:'¿Qué van a comer?',ask:'¡Buenísimo! ¿Qué van a comer?',end:'¿Te lo separo para retirar o te lo mandamos? Tocá la flechita y seguimos por WhatsApp.',
+  o:[['asado','Asado','acompañar un asado'],['pastas','Pastas','acompañar unas pastas'],['pescado','Pescado o mariscos','acompañar pescado o mariscos'],['quesos','Picada y quesos','acompañar una picada'],['postre','Algo dulce','acompañar el postre']]},
+ regalo:{t:'¿Qué le gusta tomar a esa persona?',ask:'¡Qué lindo! ¿Qué le gusta tomar a esa persona?',end:'Te lo preparamos para regalo. ¿Lo retirás o te lo mandamos? Tocá la flechita y seguimos por WhatsApp.',
+  o:[['tinto','Vino tinto','regalarle a alguien que toma tinto'],['blanco','Vino blanco','regalarle a alguien que prefiere blancos'],['espumante','Espumante','regalarle a alguien que ama las burbujas'],['whisky','Whisky','regalarle a alguien que toma whisky'],['nose','No sé, que elija Gaby','un regalo que no falla']]},
+ brindis:{t:'¿Cuántos van a brindar?',ask:'¡Salud! ¿Cuántos van a brindar?',end:'¿Te lo separo para retirar o te lo mandamos? Tocá la flechita y seguimos por WhatsApp.',
+  o:[['dos','Somos dos','brindar de a dos'],['grupo','Un grupo de amigos','brindar con amigos'],['grande','Una fiesta o evento','una fiesta o evento']]},
+ tomar:{t:'¿Qué te gusta tomar?',ask:'Me encanta. ¿Qué te gusta tomar?',end:'¿Te lo separo para retirar o te lo mandamos? Tocá la flechita y seguimos por WhatsApp.',
+  o:[['tinto','Tinto','tomar un tinto tranqui'],['blanco','Blanco','tomar un blanco bien frío'],['espumante','Espumante','tomar unas burbujas'],['whisky','Whisky','tomar un buen whisky']]}};
+const R={comer:{
+ asado:{1:['Malbec joven de Mendoza','Fresco, frutado y fácil. Aguanta bien la grasa del asado sin taparle el sabor.'],2:['Malbec de altura del Valle de Uco','Más cuerpo, fruta negra y un final largo. El clásico que nunca falla.'],3:['Blend de guarda','Malbec y Cabernet con paso por barrica. Para que la mesa haga silencio un segundo.']},
+ pastas:{1:['Bonarda','Suave y frutada, ideal con salsa roja.'],2:['Cabernet Franc','Un toque especiado que levanta cualquier tuco o boloñesa.'],3:['Pinot Noir patagónico','Elegante y liviano. Con pastas rellenas o con hongos es otra cosa.']},
+ pescado:{1:['Torrontés','Aromático y fresco. Con pescado frito o al limón, perfecto.'],2:['Sauvignon Blanc','Acidez linda y notas cítricas. Va con mariscos y ceviche.'],3:['Chardonnay de altura','Con algo de barrica, para pescados con salsa o a la manteca.']},
+ quesos:{1:['Rosado seco','Fresco y versátil, banca toda la picada.'],2:['Cabernet Franc','Con quesos estacionados y fiambres, un golazo.'],3:['Espumante extra brut','Las burbujas limpian la boca entre queso y queso.']},
+ postre:{1:['Torrontés tardío','Va con frutas, flan y tortas livianas.'],2:['Espumante dulce','Para brindar con el postre, liviano y festivo.'],3:['Licor o whisky de sobremesa','Para cerrar la noche con algo de chocolate amargo.']}},
+regalo:{
+ tinto:{1:['Malbec reserva','Un clásico que siempre queda bien.'],2:['Blend de bodega boutique','Para alguien que sabe de vinos: algo que no se consigue en el súper.'],3:['Tinto de alta gama','Etiqueta de colección, de esas que se guardan para una ocasión.']},
+ blanco:{1:['Torrontés de Cafayate','Aromático y distinto, sorprende a cualquiera.'],2:['Chardonnay con barrica','Elegante y con cuerpo, un blanco de regalo.'],3:['Blanco de alta gama patagónico','Para alguien que ya probó de todo.']},
+ espumante:{1:['Espumante extra brut','Siempre suma: se abre para festejar.'],2:['Espumante método tradicional','Burbuja fina y una presentación impecable.'],3:['Espumante premium','El regalo que se recuerda.']},
+ whisky:{1:['Whisky blend','Rico, versátil y lindo para regalar.'],2:['Single malt joven','Para el que disfruta tomarlo despacio.'],3:['Single malt añejado','Un regalo de los grandes.']},
+ nose:{1:['Malbec en estuche','Casi a todos les gusta un buen Malbec: no falla.'],2:['Caja con un tinto y un espumante','Uno para la comida y otro para brindar.'],3:['Caja armada por Gaby','Un vino de guarda y un espumante premium, en caja de madera.']}},
+brindis:{
+ dos:{1:['Espumante brut','Fresco y festivo, justo para dos copas.'],2:['Rosé brut','Frutado, fresco y bien de celebración.'],3:['Espumante premium método tradicional','Para que el brindis esté a la altura.']},
+ grupo:{1:['Espumante extra brut (llevate dos)','Rinde, gusta a todos y no pesa en el bolsillo.'],2:['Espumante y un Malbec para la comida','Brindan y después siguen con el tinto.'],3:['Espumante premium','Para descorchar en el momento justo.']},
+ grande:{1:['Espumante por caja','Te armamos precio por cantidad.'],2:['Mix de espumantes y tintos por caja','Calculamos juntos cuántas botellas hacen falta.'],3:['Selección premium para el evento','Gaby te arma la carta de vinos de la fiesta.']}},
+tomar:{
+ tinto:{1:['Malbec joven','Para tomar sin pensar mucho.'],2:['Blend tinto','Más complejo, para ir descubriéndolo copa a copa.'],3:['Tinto de guarda','Para darse un gusto de verdad.']},
+ blanco:{1:['Sauvignon Blanc','Fresco y fácil, ideal bien frío.'],2:['Torrontés de altura','Floral y aromático, muy de tarde.'],3:['Chardonnay de altura','Con cuerpo y algo de barrica.']},
+ espumante:{1:['Espumante brut','Burbujas para cualquier día.'],2:['Rosé brut','Frutado y muy fresco.'],3:['Espumante método tradicional','Burbuja fina, de las que se disfrutan despacio.']},
+ whisky:{1:['Whisky blend','Rico solo o con una piedra de hielo.'],2:['Single malt joven','Más carácter, para tomar despacio.'],3:['Single malt añejado','Si no hay comida, que la estrella sea el vaso.']}}};
+const body=$('#waBody');const now=()=>{const d=new Date();return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')};
+const add=(c,t)=>{const m=document.createElement('div');m.className='msg '+c;m.innerHTML=t+`<time>${now()}</time>`;body.appendChild(m);body.scrollTop=body.scrollHeight};
+const typing=ms=>new Promise(r=>{const t=document.createElement('div');t.className='typing';t.innerHTML='<i></i><i></i><i></i>';body.appendChild(t);body.scrollTop=body.scrollHeight;$('#waStatus').textContent='escribiendo…';setTimeout(()=>{t.remove();$('#waStatus').textContent='en línea';r()},ms)});
+const greet=()=>{body.innerHTML='';add('in','¡Hola! Soy el sommelier de BACO 🍷\nContame para qué buscás el vino y te digo cuál abrir.')};greet();
+const sel={};let chain=Promise.resolve();const run=f=>chain=chain.then(f);
+const pick=(box,c)=>{$$('.chip',box).forEach(x=>x.classList.remove('on'));c.classList.add('on')};
+const ASK3='¿Y cuánto querés gastar más o menos?';
+async function finish(){const F=FLOW[sel.para],o=F.o.find(x=>x[0]===sel.det),r=R[sel.para][sel.det][sel.pres];
+  await typing(1300);add('in',`Para ${o[2]}, te recomiendo:\n\n🍷 <b>${r[0]}</b>\n${r[1]}`);
+  await typing(900);add('in',sel.det==='grande'?'Contame cuántos son y te paso precio por caja. Tocá la flechita y seguimos por WhatsApp.':F.end);
+  $('#waGo').href=`https://wa.me/${WA}?text=${encodeURIComponent(`Hola Gaby! Busco algo para ${o[2]}. El sommelier de la web me sugirió: ${r[0]}`)}`}
+function renderQ2(){const F=FLOW[sel.para];$('#q2t').textContent=F.t;
+  $('#q2c').innerHTML=F.o.map(x=>`<button class="chip" data-v="${x[0]}">${x[1]}</button>`).join('');
+  $$('#q2c .chip').forEach(c=>c.onclick=()=>{if(sel.det===c.dataset.v)return;pick($('#q2c'),c);sel.det=c.dataset.v;
+    run(async()=>{add('out',c.textContent);if(sel.pres)await finish();else{await typing(700);add('in',ASK3)}})});
+  gsap.fromTo('#q2c .chip',{opacity:0,y:10},{opacity:1,y:0,duration:.5,stagger:.05,ease:'expo.out'})}
+$$('#q1 .chip').forEach(c=>c.onclick=()=>{if(sel.para===c.dataset.v)return;pick($('#q1'),c);
+  const restart=!!(sel.det||sel.pres);sel.para=c.dataset.v;delete sel.det;delete sel.pres;$$('#q3 .chip').forEach(x=>x.classList.remove('on'));renderQ2();
+  run(async()=>{if(restart)greet();add('out',c.textContent);await typing(700);add('in',FLOW[sel.para].ask)})});
+$$('#q3 .chip').forEach(c=>c.onclick=()=>{if(sel.pres===c.dataset.v)return;pick($('#q3'),c);sel.pres=c.dataset.v;
+  run(async()=>{add('out',c.textContent);if(!sel.para){await typing(700);add('in','Perfecto. Antes contame: ¿para qué lo buscás?')}
+    else if(!sel.det){await typing(700);add('in',FLOW[sel.para].ask)}else await finish()})});
+
+/* cava rows */
+const wines=[
+ {t:'tinto',n:'Malbec de altura',o:'Valle de Uco, Mendoza',notas:'Ciruela, violeta y un final suave.',mar:'Asado, bondiola, empanadas.',b:[80,60,70]},
+ {t:'tinto',n:'Cabernet Franc',o:'Gualtallary, Mendoza',notas:'Pimiento asado, frutos rojos, especias.',mar:'Pastas con tuco, quesos duros.',b:[75,70,65]},
+ {t:'blanco',n:'Torrontés',o:'Cafayate, Salta',notas:'Flores blancas, durazno, muy fresco.',mar:'Comida picante, pescado, sushi.',b:[30,85,20]},
+ {t:'blanco',n:'Chardonnay',o:'Tupungato, Mendoza',notas:'Manzana, vainilla y algo de manteca.',mar:'Pollo, pescados con salsa, risotto.',b:[50,60,40]},
+ {t:'espumante',n:'Extra Brut',o:'Método tradicional',notas:'Burbuja fina, pan tostado, cítricos.',mar:'Picadas, mariscos, para brindar.',b:[35,90,10]},
+ {t:'espumante',n:'Rosé Brut',o:'Patagonia',notas:'Frutilla, cereza y mucha frescura.',mar:'Entradas, salmón, postres frutales.',b:[30,80,10]},
+ {t:'destilado',n:'Single malt',o:'Whisky importado',notas:'Miel, madera, un toque ahumado.',mar:'Solo o con una piedra de hielo.',b:[90,30,85]},
+ {t:'destilado',n:'Vermut',o:'Aperitivo nacional',notas:'Hierbas, naranja, amargo justo.',mar:'Con soda y una rodaja de naranja.',b:[50,60,40]}];
+$('#rows').innerHTML=wines.map((w,i)=>`<div class="row" data-t="${w.t}"><button class="row-h" aria-expanded="false"><span class="n">${String(i+1).padStart(2,'0')}</span><h4>${w.n}</h4><span class="o">${w.o}</span><span class="pl"><em>${i===0?'Cerrar':'Ver ficha'}</em><b>+</b></span></button>
+<div class="row-b"><div class="row-bi"><dl><dt>Cómo se siente</dt><dd>${w.notas}</dd><dt style="margin-top:14px">Va con</dt><dd>${w.mar}</dd></dl>
+<div class="bars"><div class="bar">Cuerpo<i style="--v:${w.b[0]}%"></i></div><div class="bar">Frescura<i style="--v:${w.b[1]}%"></i></div><div class="bar">Madera<i style="--v:${w.b[2]}%"></i></div></div>
+<div><a class="lnk" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent('Hola Gaby! Me interesa el '+w.n+' que vi en la web. ¿Lo tenés?')}">Consultar a Gaby <span class="ar">→</span></a></div></div></div></div>`).join('');
+$$('.row').forEach(r=>{const h=$('.row-h',r),b=$('.row-b',r);h.onclick=()=>{const open=!r.classList.contains('open');
+  $$('.row.open').forEach(o=>{if(o!==r){o.classList.remove('open');gsap.to($('.row-b',o),{height:0,duration:.6,ease:'expo.out'})}});
+  r.classList.toggle('open',open);h.setAttribute('aria-expanded',open);$$('.row').forEach(x=>$('.pl em',x).textContent=x.classList.contains('open')?'Cerrar':'Ver ficha');gsap.to(b,{height:open?'auto':0,duration:.8,ease:'expo.out',onComplete:()=>ScrollTrigger.refresh()})}});
+{const f=$('.row');f.classList.add('open');$('.row-h',f).setAttribute('aria-expanded','true');$('.row-b',f).style.height='auto'}
+$$('#filters .chip').forEach(c=>c.onclick=()=>{$$('#filters .chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');const f=c.dataset.f;
+  $$('.row').forEach(r=>{r.classList.toggle('hidden',!(f==='all'||r.dataset.t===f))});
+  gsap.fromTo($$('.row:not(.hidden)'),{opacity:0,x:-20},{opacity:1,x:0,duration:.7,ease:'expo.out',stagger:.06});ScrollTrigger.refresh()});
+if(!reduce) gsap.from('.row',{opacity:0,y:30,duration:1,ease:'expo.out',stagger:.07,scrollTrigger:{trigger:'#rows',start:'top 85%'}});
+
+/* countdown */
+const target2=new Date('2026-11-27T21:00:00-03:00').getTime();
+const tick=()=>{const d=Math.max(0,target2-Date.now()),v=[Math.floor(d/864e5),Math.floor(d/36e5)%24,Math.floor(d/6e4)%60,Math.floor(d/1e3)%60];$$('#count b').forEach((b,i)=>b.textContent=String(v[i]).padStart(2,'0'));if(!d)$('#cupoTxt').textContent='¡Es hoy!'};tick();setInterval(tick,1000);
+
+/* círculo */
+let plan='2',sty='Solo tintos';
+const renderPlan=()=>{$('#planOut').innerHTML=`Caja de ${plan} botellas<br><em style="color:var(--gold2)">${sty}</em><small>Una vez por mes, con fichas de cata y una receta sugerida.</small>`;gsap.fromTo('#planOut',{opacity:0,y:10},{opacity:1,y:0,duration:.6,ease:'expo.out'})};
+$$('#plans .chip').forEach(c=>c.onclick=()=>{$$('#plans .chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');plan=c.dataset.p;renderPlan()});
+$$('#styles .chip').forEach(c=>c.onclick=()=>{$$('#styles .chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');sty=c.dataset.s;renderPlan()});renderPlan();
+
+/* empresas */
+$('#empForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);window.open(`https://wa.me/${WA}?text=${encodeURIComponent(`Hola Gaby! Quiero pedir una propuesta de cajas regalo de fin de año.\nEmpresa: ${f.get('emp')}\nCantidad: ${f.get('cant')}\nPresupuesto: ${f.get('pres')}\nIncluir: ${f.get('tipo')}`)}`,'_blank','noopener')};
+
+/* sheet */
+const sheet=$('#sheet'),card=$('#sheetCard');
+const openSheet=h=>{card.innerHTML=h+'<button class="btn btn-wine close" data-close>Entendido</button>';sheet.classList.add('open');lenis&&lenis.stop();$$('[data-close]',card).forEach(b=>b.onclick=closeSheet)};
+const closeSheet=()=>{sheet.classList.remove('open');lenis&&lenis.start()};
+sheet.addEventListener('click',e=>{if(e.target===sheet)closeSheet()});addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
+const EX={
+ hero:['La entrada','Lo primero que ve el cliente',['A medida que el cliente baja la página, el video avanza: el vino cae y llena la copa al ritmo del dedo.','Los textos cambian en tres pasos (01, 02, 03), como un catálogo de lujo.'],['Web']],
+ casa:['La casa','Quién es BACO',['Un texto que se va encendiendo palabra por palabra sobre un viñedo en movimiento.','Los números (4,7 estrellas, 118 reseñas) cuentan solos cuando aparecen.'],['Web']],
+ sommelier:['El sommelier digital','El asistente con IA, en chiquito',['El cliente contesta 3 preguntas y recibe una recomendación.','En la web es una muestra. El de verdad vive en el WhatsApp de BACO: contesta a cualquier hora, conoce el stock real y le pasa la charla a Gaby cuando hace falta.','Al final, el cliente toca la flecha y sigue por WhatsApp con el mensaje ya escrito.'],['Asistente de WhatsApp']],
+ cava:['La cava','Los vinos con su ficha',['Cada vino se abre y muestra cómo se siente, con qué va y un botón para preguntarle a Gaby.','Se filtra por tipo. Las etiquetas son de ejemplo: se cargan las reales del local.'],['Web']],
+ maridaje:['Maridaje en casa','El combo de cada fin de semana',['Hoy BACO lo anuncia solo con flyers en Instagram. Acá tiene su lugar fijo y un botón para reservar por WhatsApp.','Cambiar el menú de cada semana entra en el mantenimiento mensual.'],['Web','Mantenimiento']],
+ eventos:['Los eventos','Entradas sin ir al local',['Muestra el próximo evento con cuenta regresiva y cuántos lugares quedan.','Hoy las entradas se venden solo en el local. Con esto se reservan o pagan desde el celular y al que reserva le llega un recordatorio.','El cobro online es una mejora para más adelante; acá se muestra cómo se vería.'],['Web','Próximo paso']],
+ circulo:['Círculo BACO','La caja mensual por suscripción',['Es un club de vinos, pero no se llama "club" para que no lo confundan con BACO CLUB, otra empresa.','El cliente elige cuántas botellas y qué estilo; se cobra solo cada mes y le llega la caja con la explicación de cada vino.','Es una idea para que Gaby la piense: el precio y los vinos los decide él. No es parte de la propuesta.'],['Idea para pensar']],
+ resenas:['Las reseñas','La reputación a la vista',['BACO tiene 4,7 estrellas con 118 reseñas en Google, y eso hay que mostrarlo.','Las frases son de reseñas reales. El botón lleva a Google para que más clientes dejen la suya.'],['Web']],
+ empresas:['Regalos para empresas','Ventas grandes de fin de año',['Noviembre y diciembre son los meses de las cajas regalo.','La empresa completa el formulario y a Gaby le llega por WhatsApp con todo: cantidad, presupuesto y qué quiere incluir.'],['Web']]};
+$$('[data-explain]').forEach(b=>b.onclick=()=>{const x=EX[b.dataset.explain];openSheet(`<p class="eyebrow">${x[1]}</p><h3>${x[0]}</h3><ul>${x[2].map(t=>`<li>${t}</li>`).join('')}</ul><p style="margin-bottom:6px;font-size:13px">Viene con:</p>${x[3].map(s=>`<span class="svc">${s}</span>`).join('')}<br>`)});
+$('#pmToggle').onclick=()=>{const on=document.body.classList.toggle('pm');$('#pmToggle').setAttribute('aria-pressed',on)};
+$$('[data-reserve]').forEach(b=>b.onclick=()=>{openSheet(`<p class="eyebrow">Reserva</p><h3>${b.dataset.reserve}</h3><div class="ok" id="okMsg">¡Listo! En la versión real acá se paga con Mercado Pago y te llega la confirmación y un recordatorio el día antes.</div><form id="resForm"><label>Tu nombre<input required placeholder="Nombre y apellido"></label><label>¿Cuántas personas?<select><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5 o más</option></select></label><button class="btn btn-gold" style="width:100%;justify-content:center" type="submit">Reservar</button></form><p style="font-size:12px;margin-top:12px">Demo: no se guarda ningún dato.</p>`);$('#resForm').onsubmit=e=>{e.preventDefault();$('#okMsg').style.display='block';e.target.style.display='none'}});
+
+/* reveals (last, after dynamic content) */
+if(!reduce) ScrollTrigger.batch('.rv',{start:'top 92%',onEnter:b=>gsap.to(b,{opacity:1,y:0,duration:1.2,ease:'expo.out',stagger:.1,overwrite:'auto'})});
+addEventListener('load',()=>ScrollTrigger.refresh());
+})();
+</script>
+</body>
+</html>
